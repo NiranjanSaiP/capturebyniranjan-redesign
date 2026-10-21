@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Capture by Niranjan — photography, video editing and visual storytelling."
+    />
+    <title>About | Capture by Niranjan</title>
+    <link rel="icon" href="assets/cnicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="index.html">CAPTURE <span>BY NIRANJAN</span></a>
+        <div class="nav-right">
+          <nav class="nav-links">
+            <a href="index.html">Home</a
+            ><a href="photography.html">Photography</a
+            ><a href="video.html">Video & Film</a
+            ><a href="about.html" aria-current="page">About</a>
+          </nav>
+          <button class="theme" data-theme-toggle>Light mode</button
+          ><button class="menu-btn" aria-expanded="false">Menu</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="wrap page-intro">
+        <div class="eyebrow">03 / About</div>
+        <h1>Behind the Lens.</h1>
+      </section>
+      <section class="wrap section" style="padding-top: 10px">
+        <div class="about-grid">
+          <div class="about-portrait">
+            <img
+              src="assets/Avatar.png"
+              alt="Niranjan profile image"
+              loading="lazy"
+            />
+          </div>
+          <div>
+            <p class="about-copy">
+              I'm Niranjan — a photographer, filmmaker, and visual storyteller
+              passionate about capturing moments, exploring places, and turning
+              them into stories worth remembering.
+            </p>
+            <p class="about-copy">
+              I love playing with light, composition, and colour to create
+              visuals that do more than just look beautiful — they capture a
+              feeling. From photography to cinematic video editing, I'm always
+              exploring new ways to bring my creative vision to life.
+            </p>
+            <p class="about-copy">
+              Through <strong>Capture by Niranjan</strong>, I share my
+              perspective of the world, one frame at a time. Every project is an
+              opportunity to experiment, learn, and create something meaningful.
+            </p>
+            <p class="about-copy">
+              For me, it's not just about capturing what I see, but how I feel
+              it.
+            </p>
+            <p class="about-copy">
+              <strong>Every frame has a story. This is mine.</strong>
+            </p>
+            <div class="contact-block">
+              <h3>Have a project in mind?</h3>
+              <a class="button" href="mailto:niranjansai.p@gmail.com"
+                >Get in touch ↗</a
+              >
+            </div>
+            <p class="small-note">
+              niranjansai.p@gmail.com
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <span>© <span class="year"></span> Capture by Niranjan</span
+      ><span>Photography · Video · Visual storytelling</span
+      ><a
+        href="#"
+        onclick="
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return false;
+        "
+        >Back to top ↑</a
+      >
+    </footer>
+    <script src="script.js"></script>
+    <script>
+      document
+        .querySelectorAll(".year")
+        .forEach((e) => (e.textContent = new Date().getFullYear()));
+    </script>
+  </body>
+</html>

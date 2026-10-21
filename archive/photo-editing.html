@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Capture by Niranjan — photography, video editing and visual storytelling."
+    />
+    <title>Photo Editing Archive | Capture by Niranjan</title>
+    <link rel="icon" href="../assets/cnicon.ico" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="../index.html">CAPTURE <span>BY NIRANJAN</span></a>
+        <div class="nav-right">
+          <nav class="nav-links">
+            <a href="../index.html">Home</a
+            ><a href="../photography.html">Photography</a
+            ><a href="../video.html">Video & Film</a
+            ><a href="../about.html">About</a>
+          </nav>
+          <button class="theme" data-theme-toggle>Light mode</button
+          ><button class="menu-btn" aria-expanded="false">Menu</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="wrap page-intro">
+        <div class="eyebrow">Archived section / Retouching & color</div>
+        <h1>Photo editing archive.</h1>
+        <p>
+          Interactive comparisons for retouching, color correction and image
+          enhancement. Replace each image pair with a real original and finished
+          edit to show your work accurately.
+        </p>
+      </section>
+      <section class="wrap section" style="padding-top: 10px">
+        <div class="ba-grid">
+          <article class="ba-card">
+            <div class="ba-stage">
+              <img
+                class="ba-before"
+                src="../assets/photos/bird.JPG"
+                alt="Before edit demo"
+                loading="lazy"
+              /><img
+                class="ba-after"
+                src="../assets/photos/bird.JPG"
+                alt="After edit demo"
+                loading="lazy"
+              /><span class="ba-label left">Before</span
+              ><span class="ba-label right">After</span
+              ><span class="ba-line"></span><span class="ba-knob">↔</span
+              ><input
+                class="ba-range"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Compare before and after image"
+              />
+            </div>
+            <h3>Photo comparison 01</h3>
+            <p>Replace with your original and final edited versions.</p>
+          </article>
+          <article class="ba-card">
+            <div class="ba-stage">
+              <img
+                class="ba-before"
+                src="../assets/photos/drops.jpg"
+                alt="Before edit demo"
+                loading="lazy"
+              /><img
+                class="ba-after"
+                src="../assets/photos/drops.jpg"
+                alt="After edit demo"
+                loading="lazy"
+              /><span class="ba-label left">Before</span
+              ><span class="ba-label right">After</span
+              ><span class="ba-line"></span><span class="ba-knob">↔</span
+              ><input
+                class="ba-range"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Compare before and after image"
+              />
+            </div>
+            <h3>Photo comparison 02</h3>
+            <p>Replace with your original and final edited versions.</p>
+          </article>
+          <article class="ba-card">
+            <div class="ba-stage">
+              <img
+                class="ba-before"
+                src="../assets/photos/Jathara.jpg"
+                alt="Before edit demo"
+                loading="lazy"
+              /><img
+                class="ba-after"
+                src="../assets/photos/Jathara.jpg"
+                alt="After edit demo"
+                loading="lazy"
+              /><span class="ba-label left">Before</span
+              ><span class="ba-label right">After</span
+              ><span class="ba-line"></span><span class="ba-knob">↔</span
+              ><input
+                class="ba-range"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Compare before and after image"
+              />
+            </div>
+            <h3>Photo comparison 03</h3>
+            <p>Replace with your original and final edited versions.</p>
+          </article>
+          <article class="ba-card">
+            <div class="ba-stage">
+              <img
+                class="ba-before"
+                src="../assets/photos/Star shower.jpg"
+                alt="Before edit demo"
+                loading="lazy"
+              /><img
+                class="ba-after"
+                src="../assets/photos/Star shower.jpg"
+                alt="After edit demo"
+                loading="lazy"
+              /><span class="ba-label left">Before</span
+              ><span class="ba-label right">After</span
+              ><span class="ba-line"></span><span class="ba-knob">↔</span
+              ><input
+                class="ba-range"
+                type="range"
+                min="0"
+                max="100"
+                value="50"
+                aria-label="Compare before and after image"
+              />
+            </div>
+            <h3>Photo comparison 04</h3>
+            <p>Replace with your original and final edited versions.</p>
+          </article>
+        </div>
+        <p class="small-note">
+          Demo only: the current before preview is grayscale version of the same
+          original photo, not a separate edited image.
+        </p>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <span>© <span class="year"></span> Capture by Niranjan</span
+      ><span>Photography · Video · Visual storytelling</span
+      ><a
+        href="#"
+        onclick="
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return false;
+        "
+        >Back to top ↑</a
+      >
+    </footer>
+    <script src="../script.js"></script>
+    <script>
+      document
+        .querySelectorAll(".year")
+        .forEach((e) => (e.textContent = new Date().getFullYear()));
+    </script>
+  </body>
+</html>

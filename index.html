@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Capture by Niranjan — photography, video editing and visual storytelling."
+    />
+    <title>Home | Capture by Niranjan</title>
+    <link rel="icon" href="assets/cnicon.ico" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="index.html">CAPTURE <span>BY NIRANJAN</span></a>
+        <div class="nav-right">
+          <nav class="nav-links">
+            <a href="index.html" aria-current="page">Home</a
+            ><a href="photography.html">Photography</a
+            ><a href="video.html">Video & Film</a
+            ><a href="about.html">About</a>
+          </nav>
+          <button class="theme" data-theme-toggle>Light mode</button
+          ><button class="menu-btn" aria-expanded="false">Menu</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">Photography · Video · Visual storytelling</div>
+            <h1>Stories, seen<br />through <em>my lens.</em></h1>
+            <p>
+              A collection of moments, places, light and movement — photographed
+              and shaped by Niranjan.
+            </p>
+            <div class="actions">
+              <a class="button" href="photography.html">Explore photography ↗</a
+              ><a class="plain-link" href="video.html">Video & film</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <div class="eyebrow">Selected paths</div>
+              <h2>Explore the work.</h2>
+            </div>
+            <p>
+              Photography first, with a dedicated space for video projects.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <a class="feature" href="photography.html"
+              ><img
+                src="assets/photos/spider.jpg"
+                alt="Original sunset photograph"
+              /><span class="feature-label"
+                ><small>01 / Gallery</small><strong>Photography</strong></span
+              ></a
+            ><a class="feature" href="video.html"
+              ><img
+                src="assets/photos/thum.gif"
+                alt="Original video still"
+              /><span class="feature-label"
+                ><small>02 / Motion</small
+                ><strong>Video & cinematography</strong></span
+              ></a
+            >
+          </div>
+          <div class="quick-links">
+            <a class="quick-link" href="photography.html"
+              ><small>01</small>
+              <h3>Photography</h3>
+              <p>Browse the original photographs.</p></a
+            ><a class="quick-link" href="video.html"
+              ><small>02</small>
+              <h3>Video & film</h3>
+              <p>Long-form films and vertical edits.</p></a
+            ><a class="quick-link" href="about.html"
+              ><small>03</small>
+              <h3>About</h3>
+              <p>Behind the lens.</p></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <span>© <span class="year"></span> Capture by Niranjan</span
+      ><span>Photography · Video · Visual storytelling</span
+      ><a
+        href="#"
+        onclick="
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return false;
+        "
+        >Back to top ↑</a
+      >
+    </footer>
+    <script src="script.js"></script>
+    <script>
+      document
+        .querySelectorAll(".year")
+        .forEach((e) => (e.textContent = new Date().getFullYear()));
+    </script>
+  </body>
+</html>
