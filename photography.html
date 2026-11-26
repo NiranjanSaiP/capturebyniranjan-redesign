@@ -12,536 +12,768 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="film-grain" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header class="nav">
       <div class="wrap nav-inner">
-        <a class="brand" href="index.html">CAPTURE <span>BY NIRANJAN</span></a>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          CAPTURE <span>BY NIRANJAN</span>
+        </a>
         <div class="nav-right">
-          <nav class="nav-links">
-            <a href="index.html">Home</a
-            ><a href="photography.html" aria-current="page">Photography</a
-            ><a href="video.html">Video & Film</a
-            ><a href="about.html">About</a>
+          <nav class="nav-links" aria-label="Primary">
+            <a href="index.html">Home</a>
+            <a href="photography.html" aria-current="page">Photography</a>
+            <a href="video.html">Video &amp; Film</a>
+            <a href="about.html">About</a>
           </nav>
-          <button class="theme" data-theme-toggle>Light mode</button
-          ><button class="menu-btn" aria-expanded="false">Menu</button>
+          <button class="theme" type="button" data-theme-toggle>Light mode</button>
+          <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
         </div>
       </div>
     </header>
+
     <main>
       <section class="wrap page-intro">
         <div class="eyebrow">01 / Original photographs</div>
-        <h1>Photography.</h1>
-        <p>
-          Browse the collection by subject and select any image to view it
-          full-screen.
+        <h1>
+          <span class="reveal-line"><span style="--d: 40ms">Photo<em>graphy.</em></span></span>
+        </h1>
+        <p class="reveal-line">
+          <span style="--d: 140ms">
+            Browse the collection by subject and select any frame to inspect it
+            in the cinema lightbox.
+          </span>
         </p>
-        <div class="filters">
-          <button class="filter active" data-filter="all">
-            All photographs</button
-          ><button class="filter" data-filter="Nature">Nature</button
-          ><button class="filter" data-filter="Night &amp; Sky">
-            Night & sky</button
-          ><button class="filter" data-filter="Places &amp; Street">
-            Places & street</button
-          ><button class="filter" data-filter="Everyday">Everyday</button>
+
+        <div class="gallery-toolbar">
+          <div class="filters" role="group" aria-label="Filter photographs by subject">
+            <button class="filter active" type="button" data-filter="all">
+              All photographs <span class="filter-count" data-count-for="all">29</span>
+            </button>
+            <button class="filter" type="button" data-filter="Nature">
+              Nature <span class="filter-count" data-count-for="Nature"></span>
+            </button>
+            <button class="filter" type="button" data-filter="Night &amp; Sky">
+              Night &amp; sky <span class="filter-count" data-count-for="Night & Sky"></span>
+            </button>
+            <button class="filter" type="button" data-filter="Places &amp; Street">
+              Places &amp; street <span class="filter-count" data-count-for="Places & Street"></span>
+            </button>
+            <button class="filter" type="button" data-filter="Everyday">
+              Everyday <span class="filter-count" data-count-for="Everyday"></span>
+            </button>
+          </div>
+
+          <div class="view-switch" role="group" aria-label="Gallery layout">
+            <button class="view-btn active" type="button" data-view="masonry">
+              Masonry
+            </button>
+            <button class="view-btn" type="button" data-view="grid">
+              Contact Sheet
+            </button>
+          </div>
         </div>
       </section>
-      <section class="wrap" style="padding-bottom: 80px">
+
+      <section class="wrap" style="padding-bottom: 88px">
         <div class="masonry" id="gallery">
           <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Nature"
             data-src="assets/photos/birds.JPG"
             data-name="Ibis in Flight"
           >
-            <img
-              src="assets/photos/birds.JPG"
-              alt="Ibis in Flight — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Ibis in Flight</span><span>Nature</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/birds.JPG" width="6016" height="4016" decoding="async" alt="Ibis in Flight — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Ibis in Flight</span>
+                <span class="photo-cat">Nature</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Ibis in Flight</span><span>Nature</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Nature"
             data-src="assets/photos/drops.jpg"
             data-name="Raindrops on Branches"
           >
-            <img
-              src="assets/photos/drops.jpg"
-              alt="Raindrops on Branches — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Raindrops on Branches</span><span>Nature</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/drops.jpg" width="1920" height="1080" decoding="async" alt="Raindrops on Branches — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Raindrops on Branches</span>
+                <span class="photo-cat">Nature</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Raindrops on Branches</span><span>Nature</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Everyday"
             data-src="assets/photos/Eveshades.jpg"
             data-name="Twilight Time-Slice"
           >
-            <img
-              src="assets/photos/Eveshades.jpg"
-              alt="Twilight Time-Slice — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Twilight Time-Slice</span><span>Everyday</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/Eveshades.jpg" width="6016" height="4016" decoding="async" alt="Twilight Time-Slice — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Twilight Time-Slice</span>
+                <span class="photo-cat">Everyday</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Twilight Time-Slice</span><span>Everyday</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/gaintwheel.jpg"
             data-name="Hillside Ferris Wheel"
           >
-            <img
-              src="assets/photos/gaintwheel.jpg"
-              alt="Hillside Ferris Wheel — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Hillside Ferris Wheel</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/gaintwheel.jpg" width="4000" height="2252" decoding="async" alt="Hillside Ferris Wheel — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Hillside Ferris Wheel</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Hillside Ferris Wheel</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/jathara 2.jpg"
             data-name="Jathara Fireworks"
           >
-            <img
-              src="assets/photos/jathara 2.jpg"
-              alt="Jathara Fireworks — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Jathara Fireworks</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/jathara 2.jpg" width="3840" height="2160" decoding="async" alt="Jathara Fireworks — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Jathara Fireworks</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Jathara Fireworks</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/Jathara.jpg"
             data-name="Jathara Embers"
           >
-            <img
-              src="assets/photos/Jathara.jpg"
-              alt="Jathara Embers — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Jathara Embers</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/Jathara.jpg" width="3840" height="2160" decoding="async" alt="Jathara Embers — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Jathara Embers</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Jathara Embers</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/ktp sunset.jpg"
             data-name="Magenta River Dusk"
           >
-            <img
-              src="assets/photos/ktp sunset.jpg"
-              alt="Magenta River Dusk — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Magenta River Dusk</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/ktp sunset.jpg" width="3000" height="4000" decoding="async" alt="Magenta River Dusk — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Magenta River Dusk</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Magenta River Dusk</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Everyday"
             data-src="assets/photos/ktp.jpg"
             data-name="Silver Tide"
           >
-            <img
-              src="assets/photos/ktp.jpg"
-              alt="Silver Tide — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Silver Tide</span><span>Everyday</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/ktp.jpg" width="2252" height="4000" decoding="async" alt="Silver Tide — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Silver Tide</span>
+                <span class="photo-cat">Everyday</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Silver Tide</span><span>Everyday</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/moon,birds.JPG"
             data-name="Half Moon &amp; Wings"
           >
-            <img
-              src="assets/photos/moon,birds.JPG"
-              alt="Half Moon &amp; Wings — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Half Moon &amp; Wings</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/moon,birds.JPG" width="6016" height="4016" decoding="async" alt="Half Moon &amp; Wings — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Half Moon &amp; Wings</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Half Moon &amp; Wings</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/onecity.jpg"
             data-name="Monsoon Skyline"
           >
-            <img
-              src="assets/photos/onecity.jpg"
-              alt="Monsoon Skyline — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Monsoon Skyline</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/onecity.jpg" width="2252" height="4000" decoding="async" alt="Monsoon Skyline — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Monsoon Skyline</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Monsoon Skyline</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/rjy.jpg"
             data-name="Godavari Bridge Dusk"
           >
-            <img
-              src="assets/photos/rjy.jpg"
-              alt="Godavari Bridge Dusk — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Godavari Bridge Dusk</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/rjy.jpg" width="4000" height="2252" decoding="async" alt="Godavari Bridge Dusk — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Godavari Bridge Dusk</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Godavari Bridge Dusk</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/Sky gradient.jpg"
             data-name="Violet Night Haze"
           >
-            <img
-              src="assets/photos/Sky gradient.jpg"
-              alt="Violet Night Haze — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Violet Night Haze</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/Sky gradient.jpg" width="4000" height="2252" decoding="async" alt="Violet Night Haze — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Violet Night Haze</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Violet Night Haze</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Nature"
             data-src="assets/photos/Spider.jpg"
             data-name="Monochrome Web"
           >
-            <img
-              src="assets/photos/Spider.jpg"
-              alt="Monochrome Web — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Monochrome Web</span><span>Nature</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/Spider.jpg" width="4032" height="3006" decoding="async" alt="Monochrome Web — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Monochrome Web</span>
+                <span class="photo-cat">Nature</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Monochrome Web</span><span>Nature</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/squar.jpg"
             data-name="Morning Mist &amp; Palms"
           >
-            <img
-              src="assets/photos/squar.jpg"
-              alt="Morning Mist &amp; Palms — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Morning Mist &amp; Palms</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/squar.jpg" width="4000" height="3000" decoding="async" alt="Morning Mist &amp; Palms — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Morning Mist &amp; Palms</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Morning Mist &amp; Palms</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/Star shower.jpg"
             data-name="Vertical Star Trails"
           >
-            <img
-              src="assets/photos/Star shower.jpg"
-              alt="Vertical Star Trails — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Vertical Star Trails</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/Star shower.jpg" width="2160" height="3840" decoding="async" alt="Vertical Star Trails — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Vertical Star Trails</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Vertical Star Trails</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/stars.jpg"
             data-name="Night Sky &amp; Terrace"
           >
-            <img
-              src="assets/photos/stars.jpg"
-              alt="Night Sky &amp; Terrace — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Night Sky &amp; Terrace</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/stars.jpg" width="2160" height="3840" decoding="async" alt="Night Sky &amp; Terrace — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Night Sky &amp; Terrace</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Night Sky &amp; Terrace</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/StarStaX_DSC_8780-DSC_8913_lighten.jpg"
             data-name="Long-Exposure Star Trails"
           >
-            <img
-              src="assets/photos/StarStaX_DSC_8780-DSC_8913_lighten.jpg"
-              alt="Long-Exposure Star Trails — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Long-Exposure Star Trails</span
-              ><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img
+                src="assets/photos/StarStaX_DSC_8780-DSC_8913_lighten.jpg"
+                width="6016"
+                height="4016"
+                decoding="async"
+                alt="Long-Exposure Star Trails — photograph by Niranjan"
+                loading="lazy"
+              />
+              <div class="photo-overlay">
+                <span class="photo-title">Long-Exposure Star Trails</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Long-Exposure Star Trails</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/sunset.jpg"
             data-name="Crimson Sun"
           >
-            <img
-              src="assets/photos/sunset.jpg"
-              alt="Crimson Sun — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Crimson Sun</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/sunset.jpg" width="1907" height="3390" decoding="async" alt="Crimson Sun — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Crimson Sun</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Crimson Sun</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/sunsetvjy.jpg"
             data-name="Golden River Crossing"
           >
-            <img
-              src="assets/photos/sunsetvjy.jpg"
-              alt="Golden River Crossing — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Golden River Crossing</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/sunsetvjy.jpg" width="2160" height="3840" decoding="async" alt="Golden River Crossing — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Golden River Crossing</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Golden River Crossing</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/tenetipark.jpg"
             data-name="Stranded Ship at Tenneti"
           >
-            <img
-              src="assets/photos/tenetipark.jpg"
-              alt="Stranded Ship at Tenneti — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Stranded Ship at Tenneti</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/tenetipark.jpg" width="4000" height="2252" decoding="async" alt="Stranded Ship at Tenneti — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Stranded Ship at Tenneti</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Stranded Ship at Tenneti</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/new/river-panorama.jpg"
             data-name="Riverbank Boats"
           >
-            <img
-              src="assets/photos/new/river-panorama.jpg"
-              alt="Riverbank Boats — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Riverbank Boats</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/new/river-panorama.jpg" width="2048" height="1153" decoding="async" alt="Riverbank Boats — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Riverbank Boats</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Riverbank Boats</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/new/festival-boat.jpg"
             data-name="Festival Idol Boat"
           >
-            <img
-              src="assets/photos/new/festival-boat.jpg"
-              alt="Festival Idol Boat — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Festival Idol Boat</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/new/festival-boat.jpg" width="2048" height="1153" decoding="async" alt="Festival Idol Boat — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Festival Idol Boat</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Festival Idol Boat</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Nature"
             data-src="assets/photos/new/Butterfly.jpeg"
             data-name="Tiger Butterfly on Lantana"
           >
-            <img
-              src="assets/photos/new/Butterfly.jpeg"
-              alt="Tiger Butterfly on Lantana — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Tiger Butterfly on Lantana</span><span>Nature</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/new/Butterfly.jpeg" width="1550" height="2048" decoding="async" alt="Tiger Butterfly on Lantana — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Tiger Butterfly on Lantana</span>
+                <span class="photo-cat">Nature</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Tiger Butterfly on Lantana</span><span>Nature</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/new/cloud-formation.jpg"
             data-name="Estuary Cloud Horizon"
           >
-            <img
-              src="assets/photos/new/cloud-formation.jpg"
-              alt="Estuary Cloud Horizon — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Estuary Cloud Horizon</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/new/cloud-formation.jpg" width="2048" height="691" decoding="async" alt="Estuary Cloud Horizon — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Estuary Cloud Horizon</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Estuary Cloud Horizon</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/new/Jeep.jpg"
             data-name="Jeep in Misty Hills"
           >
-            <img
-              src="assets/photos/new/Jeep.jpg"
-              alt="Jeep in Misty Hills — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Jeep in Misty Hills</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/new/Jeep.jpg" width="1536" height="2048" decoding="async" alt="Jeep in Misty Hills — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Jeep in Misty Hills</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Jeep in Misty Hills</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/new/pastel-sky.jpg"
             data-name="Cumulus in Blue"
           >
-            <img
-              src="assets/photos/new/pastel-sky.jpg"
-              alt="Cumulus in Blue — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Cumulus in Blue</span><span>Night &amp; Sky</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/new/pastel-sky.jpg" width="1153" height="2048" decoding="async" alt="Cumulus in Blue — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Cumulus in Blue</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Cumulus in Blue</span><span>Night &amp; Sky</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/new/fishing-boats.jpg"
             data-name="Terracotta Rooftops"
           >
-            <img
-              src="assets/photos/new/fishing-boats.jpg"
-              alt="Terracotta Rooftops — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Terracotta Rooftops</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/new/fishing-boats.jpg" width="1153" height="2048" decoding="async" alt="Terracotta Rooftops — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Terracotta Rooftops</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Terracotta Rooftops</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Places &amp; Street"
             data-src="assets/photos/new/town-from-above.jpg"
             data-name="Flooded Paddy Fields"
           >
-            <img
-              src="assets/photos/new/town-from-above.jpg"
-              alt="Flooded Paddy Fields — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Flooded Paddy Fields</span><span>Places &amp; Street</span></span
-            ></button
-          ><button
+            <div class="photo-frame">
+              <img src="assets/photos/new/town-from-above.jpg" width="2048" height="1153" decoding="async" alt="Flooded Paddy Fields — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Flooded Paddy Fields</span>
+                <span class="photo-cat">Places &amp; Street</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Flooded Paddy Fields</span><span>Places &amp; Street</span></span>
+          </button>
+
+          <button
             class="photo-item"
             type="button"
+            data-cursor="VIEW"
             data-category="Night &amp; Sky"
             data-src="assets/photos/new/sunset-river.jpg"
             data-name="Pastel Vapor Trail"
           >
-            <img
-              src="assets/photos/new/sunset-river.jpg"
-              alt="Pastel Vapor Trail — photograph by Niranjan"
-              loading="lazy"
-            /><span class="photo-caption"
-              ><span>Pastel Vapor Trail</span><span>Night &amp; Sky</span></span
-            >
+            <div class="photo-frame">
+              <img src="assets/photos/new/sunset-river.jpg" width="1536" height="2048" decoding="async" alt="Pastel Vapor Trail — photograph by Niranjan" loading="lazy" />
+              <div class="photo-overlay">
+                <span class="photo-title">Pastel Vapor Trail</span>
+                <span class="photo-cat">Night &amp; Sky</span>
+              </div>
+            </div>
+            <span class="photo-caption"><span>Pastel Vapor Trail</span><span>Night &amp; Sky</span></span>
           </button>
         </div>
       </section>
-      <div class="modal" id="photoModal" role="dialog" aria-modal="true">
-        <button class="modal-close" aria-label="Close">×</button
-        ><button class="modal-prev" aria-label="Previous">←</button
-        ><img id="modalImage" alt="" /><button
-          class="modal-next"
-          aria-label="Next"
-        >
-          →
-        </button>
-        <div class="modal-caption" id="modalCaption"></div>
+
+      <div
+        class="modal"
+        id="photoModal"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Photograph lightbox"
+      >
+        <button class="modal-btn modal-close" type="button" aria-label="Close">×</button>
+        <div class="modal-stage">
+          <button class="modal-btn modal-prev" type="button" aria-label="Previous">←</button>
+          <img id="modalImage" alt="" />
+          <button class="modal-btn modal-next" type="button" aria-label="Next">→</button>
+        </div>
+        <div class="modal-bar">
+          <div class="modal-caption" id="modalCaption"></div>
+          <div class="modal-count" id="modalCount">01 / 29</div>
+        </div>
+        <div class="modal-rail" id="modalRail" aria-label="Thumbnail navigation"></div>
       </div>
+
       <script>
-        const all = [...document.querySelectorAll(".photo-item")];
-        let shown = all.slice(),
-          idx = 0;
-        const m = document.getElementById("photoModal"),
-          im = document.getElementById("modalImage"),
-          cap = document.getElementById("modalCaption");
-        function openPic(i) {
-          if (!shown.length) return;
-          idx = (i + shown.length) % shown.length;
-          const b = shown[idx];
-          im.src = b.dataset.src;
-          im.alt = b.dataset.name;
-          cap.textContent = b.dataset.name + " · " + b.dataset.category;
-          m.classList.add("open");
-          document.body.style.overflow = "hidden";
-        }
-        function closePic() {
-          m.classList.remove("open");
-          document.body.style.overflow = "";
-        }
-        all.forEach((b) =>
-          b.addEventListener("click", () => openPic(shown.indexOf(b))),
-        );
-        document.querySelectorAll("[data-filter]").forEach((b) =>
-          b.addEventListener("click", () => {
-            document
-              .querySelectorAll("[data-filter]")
-              .forEach((x) => x.classList.toggle("active", x === b));
-            all.forEach(
-              (x) =>
-                (x.hidden =
-                  b.dataset.filter !== "all" &&
-                  x.dataset.category !== b.dataset.filter),
-            );
-            shown = all.filter((x) => !x.hidden);
-          }),
-        );
-        m.querySelector(".modal-close").addEventListener("click", closePic);
-        m.querySelector(".modal-prev").addEventListener("click", () =>
-          openPic(idx - 1),
-        );
-        m.querySelector(".modal-next").addEventListener("click", () =>
-          openPic(idx + 1),
-        );
-        m.addEventListener("click", (e) => {
-          if (e.target === m) closePic();
-        });
-        document.addEventListener("keydown", (e) => {
-          if (!m.classList.contains("open")) return;
-          if (e.key === "Escape") closePic();
-          if (e.key === "ArrowLeft") openPic(idx - 1);
-          if (e.key === "ArrowRight") openPic(idx + 1);
-        });
+        (() => {
+          const gallery = document.getElementById("gallery");
+          const all = [...document.querySelectorAll(".photo-item")];
+          let shown = all.slice();
+          let idx = 0;
+
+          document.querySelectorAll("[data-count-for]").forEach((badge) => {
+            const cat = badge.dataset.countFor;
+            const count =
+              cat === "all"
+                ? all.length
+                : all.filter((el) => el.dataset.category === cat).length;
+            badge.textContent = String(count).padStart(2, "0");
+          });
+
+          const m = document.getElementById("photoModal");
+          const im = document.getElementById("modalImage");
+          const cap = document.getElementById("modalCaption");
+          const countEl = document.getElementById("modalCount");
+          const rail = document.getElementById("modalRail");
+
+          function buildRail() {
+            rail.innerHTML = "";
+            shown.forEach((item, i) => {
+              const t = document.createElement("button");
+              t.type = "button";
+              t.className = "modal-thumb" + (i === idx ? " active" : "");
+              t.setAttribute("aria-label", item.dataset.name);
+              const ti = document.createElement("img");
+              ti.src = item.dataset.src;
+              ti.alt = "";
+              ti.loading = "lazy";
+              t.append(ti);
+              t.addEventListener("click", () => openPic(i));
+              rail.append(t);
+            });
+          }
+
+          function openPic(i) {
+            if (!shown.length) return;
+            idx = (i + shown.length) % shown.length;
+            const b = shown[idx];
+            im.classList.remove("loaded");
+            im.onload = () => im.classList.add("loaded");
+            im.src = b.dataset.src;
+            im.alt = b.dataset.name;
+            if (im.complete) im.classList.add("loaded");
+            cap.textContent = `${b.dataset.name} · ${b.dataset.category}`;
+            countEl.textContent = `${String(idx + 1).padStart(2, "0")} / ${String(shown.length).padStart(2, "0")}`;
+            if (rail.children.length !== shown.length) {
+              buildRail();
+            }
+            [...rail.children].forEach((thumb, ti) => {
+              const active = ti === idx;
+              thumb.classList.toggle("active", active);
+              if (active) thumb.scrollIntoView({ inline: "center", behavior: "smooth" });
+            });
+            m.classList.add("open");
+            document.body.style.overflow = "hidden";
+          }
+
+          function closePic() {
+            m.classList.remove("open");
+            document.body.style.overflow = "";
+          }
+
+          all.forEach((b) =>
+            b.addEventListener("click", () => openPic(shown.indexOf(b))),
+          );
+
+          document.querySelectorAll("[data-filter]").forEach((b) =>
+            b.addEventListener("click", () => {
+              document
+                .querySelectorAll("[data-filter]")
+                .forEach((x) => x.classList.toggle("active", x === b));
+              gallery.classList.add("is-filtering");
+              setTimeout(() => {
+                all.forEach((x) => {
+                  const hide =
+                    b.dataset.filter !== "all" &&
+                    x.dataset.category !== b.dataset.filter;
+                  x.hidden = hide;
+                });
+                shown = all.filter((x) => !x.hidden);
+                rail.innerHTML = "";
+                gallery.classList.remove("is-filtering");
+              }, 140);
+            }),
+          );
+
+          document.querySelectorAll("[data-view]").forEach((btn) =>
+            btn.addEventListener("click", () => {
+              document
+                .querySelectorAll("[data-view]")
+                .forEach((x) => x.classList.toggle("active", x === btn));
+              gallery.classList.toggle("grid-mode", btn.dataset.view === "grid");
+            }),
+          );
+
+          m.querySelector(".modal-close").addEventListener("click", closePic);
+          m.querySelector(".modal-prev").addEventListener("click", () => openPic(idx - 1));
+          m.querySelector(".modal-next").addEventListener("click", () => openPic(idx + 1));
+          m.addEventListener("click", (e) => {
+            if (e.target === m || e.target.classList.contains("modal-stage")) closePic();
+          });
+
+          let touchX = 0;
+          m.addEventListener(
+            "touchstart",
+            (e) => {
+              touchX = e.changedTouches[0].clientX;
+            },
+            { passive: true },
+          );
+          m.addEventListener(
+            "touchend",
+            (e) => {
+              const dx = e.changedTouches[0].clientX - touchX;
+              if (Math.abs(dx) > 48) openPic(dx > 0 ? idx - 1 : idx + 1);
+            },
+            { passive: true },
+          );
+
+          document.addEventListener("keydown", (e) => {
+            if (!m.classList.contains("open")) return;
+            if (e.key === "Escape") closePic();
+            if (e.key === "ArrowLeft") openPic(idx - 1);
+            if (e.key === "ArrowRight") openPic(idx + 1);
+          });
+        })();
       </script>
     </main>
+
     <footer class="wrap footer">
-      <span>© <span class="year"></span> Capture by Niranjan</span
-      ><span>Photography · Video · Visual storytelling</span
-      ><a
+      <span>© <span class="year"></span> Capture by Niranjan</span>
+      <span>Photography · Video · Visual storytelling</span>
+      <a
         href="#"
-        onclick="
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-          return false;
-        "
+        onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;"
         >Back to top ↑</a
       >
     </footer>
+
     <script src="script.js"></script>
-    <script>
-      document
-        .querySelectorAll(".year")
-        .forEach((e) => (e.textContent = new Date().getFullYear()));
-    </script>
   </body>
 </html>
