@@ -12,131 +12,89 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="film-grain" aria-hidden="true"></div>
-    <div class="scroll-progress" aria-hidden="true"></div>
-
     <header class="nav">
       <div class="wrap nav-inner">
-        <a class="brand" href="index.html">
-          <span class="brand-mark" aria-hidden="true"></span>
-          CAPTURE <span>BY NIRANJAN</span>
-        </a>
+        <a class="brand" href="index.html">CAPTURE <span>BY NIRANJAN</span></a>
         <div class="nav-right">
-          <nav class="nav-links" aria-label="Primary">
-            <a href="index.html">Home</a>
-            <a href="photography.html">Photography</a>
-            <a href="video.html">Video &amp; Film</a>
-            <a href="about.html" aria-current="page">About</a>
+          <nav class="nav-links">
+            <a href="index.html">Home</a
+            ><a href="photography.html">Photography</a
+            ><a href="video.html">Video & Film</a
+            ><a href="about.html" aria-current="page">About</a>
           </nav>
-          <button class="theme" type="button" data-theme-toggle>Light mode</button>
-          <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+          <button class="theme" data-theme-toggle>Light mode</button
+          ><button class="menu-btn" aria-expanded="false">Menu</button>
         </div>
       </div>
     </header>
-
     <main>
       <section class="wrap page-intro">
         <div class="eyebrow">03 / About</div>
-        <h1>
-          <span class="reveal-line"><span style="--d: 40ms">Behind the <em>Lens.</em></span></span>
-        </h1>
+        <h1>Behind the Lens.</h1>
       </section>
-
-      <section class="wrap section" style="padding-top: 12px">
+      <section class="wrap section" style="padding-top: 10px">
         <div class="about-grid">
-          <div class="about-portrait" data-reveal>
-            <div class="portrait-frame">
-              <img src="assets/Avatar.png" alt="Niranjan profile portrait" />
-              <div class="portrait-caption">
-                <span>Niranjan Sai</span>
-                <span>Photographer · Filmmaker</span>
-              </div>
-            </div>
+          <div class="about-portrait">
+            <img
+              src="assets/Avatar.png"
+              alt="Niranjan profile image"
+              loading="lazy"
+            />
           </div>
-
           <div>
-            <p class="about-lead" data-reveal>
+            <p class="about-copy">
               I'm Niranjan — a photographer, filmmaker, and visual storyteller
               passionate about capturing moments, exploring places, and turning
               them into stories worth remembering.
             </p>
-            <p class="about-copy" data-reveal>
+            <p class="about-copy">
               I love playing with light, composition, and colour to create
               visuals that do more than just look beautiful — they capture a
               feeling. From photography to cinematic video editing, I'm always
               exploring new ways to bring my creative vision to life.
             </p>
-            <p class="about-copy" data-reveal>
+            <p class="about-copy">
               Through <strong>Capture by Niranjan</strong>, I share my
               perspective of the world, one frame at a time. Every project is an
               opportunity to experiment, learn, and create something meaningful.
             </p>
-            <p class="about-copy" data-reveal>
+            <p class="about-copy">
               For me, it's not just about capturing what I see, but how I feel
               it.
             </p>
-            <p class="about-copy" data-reveal>
+            <p class="about-copy">
               <strong>Every frame has a story. This is mine.</strong>
             </p>
-
-            <div class="discipline-grid">
-              <div class="discipline-card" data-reveal>
-                <small>01 / STILL</small>
-                <h3>Photography</h3>
-                <p>Nature, night skies, street rhythms and quiet everyday light.</p>
-              </div>
-              <div class="discipline-card" data-reveal>
-                <small>02 / MOTION</small>
-                <h3>Video &amp; Editing</h3>
-                <p>Long-form travel &amp; event films, pacing and vertical reels.</p>
-              </div>
-              <div class="discipline-card" data-reveal>
-                <small>03 / GRADE</small>
-                <h3>Colour &amp; Mood</h3>
-                <p>Atmospheric tones shaped to match the emotion of the moment.</p>
-              </div>
-              <div class="discipline-card" data-reveal>
-                <small>04 / STORY</small>
-                <h3>Visual Direction</h3>
-                <p>Framing real places and people with clarity and intent.</p>
-              </div>
-            </div>
-
-            <div class="contact-block" data-reveal>
+            <div class="contact-block">
               <h3>Have a project in mind?</h3>
-              <div class="contact-actions">
-                <a
-                  class="button"
-                  href="mailto:niranjansai.p@gmail.com"
-                  data-cursor="EMAIL"
-                  >Get in touch <span aria-hidden="true">↗</span></a
-                >
-                <button
-                  class="button button-ghost"
-                  type="button"
-                  data-copy-email="niranjansai.p@gmail.com"
-                  data-cursor="COPY"
-                >
-                  Copy email
-                </button>
-              </div>
+              <a class="button" href="mailto:niranjansai.p@gmail.com"
+                >Get in touch ↗</a
+              >
             </div>
-            <p class="small-note" data-reveal>niranjansai.p@gmail.com</p>
+            <p class="small-note">
+              niranjansai.p@gmail.com
+            </p>
           </div>
         </div>
       </section>
     </main>
-
     <footer class="wrap footer">
-      <span>© <span class="year"></span> Capture by Niranjan</span>
-      <span>Photography · Video · Visual storytelling</span>
-      <a
+      <span>© <span class="year"></span> Capture by Niranjan</span
+      ><span>Photography · Video · Visual storytelling</span
+      ><a
         href="#"
-        onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;"
+        onclick="
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return false;
+        "
         >Back to top ↑</a
       >
     </footer>
-
     <script src="script.js"></script>
+    <script>
+      document
+        .querySelectorAll(".year")
+        .forEach((e) => (e.textContent = new Date().getFullYear()));
+    </script>
   </body>
 </html>

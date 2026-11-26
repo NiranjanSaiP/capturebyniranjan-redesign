@@ -13,72 +13,43 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="film-grain" aria-hidden="true"></div>
-    <div class="scroll-progress" aria-hidden="true"></div>
-
     <header class="nav">
       <div class="wrap nav-inner">
-        <a class="brand" href="index.html">
-          <span class="brand-mark" aria-hidden="true"></span>
-          CAPTURE <span>BY NIRANJAN</span>
-        </a>
+        <a class="brand" href="index.html">CAPTURE <span>BY NIRANJAN</span></a>
         <div class="nav-right">
-          <nav class="nav-links" aria-label="Primary">
-            <a href="index.html">Home</a>
-            <a href="photography.html">Photography</a>
-            <a href="video.html" aria-current="page">Video &amp; Film</a>
-            <a href="about.html">About</a>
+          <nav class="nav-links">
+            <a href="index.html">Home</a
+            ><a href="photography.html">Photography</a
+            ><a href="video.html" aria-current="page">Video & Film</a
+            ><a href="about.html">About</a>
           </nav>
-          <button class="theme" type="button" data-theme-toggle>Light mode</button>
-          <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
+          <button class="theme" data-theme-toggle>Light mode</button
+          ><button class="menu-btn" aria-expanded="false">Menu</button>
         </div>
       </div>
     </header>
-
     <main>
       <section class="wrap page-intro">
         <div class="eyebrow">02 / Moving image</div>
-        <h1>
-          <span class="reveal-line"><span style="--d: 40ms">Video &amp; <em>film.</em></span></span>
-        </h1>
-        <p class="reveal-line">
-          <span style="--d: 140ms">
-            Separate spaces for long-form edits, cinematic work and vertical
-            Reels, featuring selected films and edits.
-          </span>
+        <h1>Video & film.</h1>
+        <p>
+          Separate spaces for long-form edits, cinematic work and vertical
+          Reels, featuring selected films and edits.
         </p>
       </section>
-
-      <section class="wrap section" style="padding-top: 12px">
-        <div class="section-head" data-reveal>
+      <section class="wrap section" style="padding-top: 10px">
+        <div class="section-head">
           <div>
-            <div class="eyebrow">01 / Landscape format · 16:9</div>
-            <h2>Long-<em>form.</em></h2>
+            <div class="eyebrow">01 / Landscape format</div>
+            <h2>Long-form.</h2>
           </div>
           <div class="carousel-controls">
-            <button
-              class="arrow"
-              type="button"
-              data-move="longTrack"
-              data-dir="-1"
-              aria-label="Scroll long-form videos left"
-            >
-              ←
-            </button>
-            <button
-              class="arrow"
-              type="button"
-              data-move="longTrack"
-              data-dir="1"
-              aria-label="Scroll long-form videos right"
-            >
-              →
-            </button>
+            <button class="arrow" data-move="longTrack" data-dir="-1">←</button
+            ><button class="arrow" data-move="longTrack" data-dir="1">→</button>
           </div>
         </div>
-
-        <div class="carousel" id="longTrack" data-carousel data-cursor="DRAG">
-          <article class="project" data-reveal>
+        <div class="carousel" id="longTrack" data-carousel>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/B_C8LIkJYtQ"
@@ -90,13 +61,8 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Long-form Film 01</h3>
-              <span>16:9 · Film</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/i0voM2zdYq4"
@@ -108,13 +74,8 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Long-form Film 02</h3>
-              <span>16:9 · Film</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/HkHWQODZLPU"
@@ -126,13 +87,8 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Long-form Film 03</h3>
-              <span>16:9 · Film</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/8o8rv2TeXhU"
@@ -144,31 +100,29 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Long-form Film 04</h3>
-              <span>16:9 · Film</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
-                src="https://www.youtube-nocookie.com/embed/3d09sdeolFM"
+                src="https://www.youtube.com/embed/3d09sdeolFM"
                 data-video-id="3d09sdeolFM"
                 title="Travel Film"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Travel Film</h3>
-              <span>16:9 · Travel</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/bA-6U1A007c"
@@ -176,17 +130,20 @@
                 title="Cinematic Wedding Film"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Cinematic Wedding Film</h3>
-              <span>16:9 · Wedding</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/zNCiRCCmTzY"
@@ -194,17 +151,20 @@
                 title="PreBirthday Film"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Pre-Birthday Film I</h3>
-              <span>16:9 · Portrait</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/Xc2bkYkrnNc"
@@ -212,17 +172,20 @@
                 title="PreBirthday Film"
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="
+                  accelerometer;
+                  autoplay;
+                  clipboard-write;
+                  encrypted-media;
+                  gyroscope;
+                  picture-in-picture;
+                  web-share;
+                "
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Pre-Birthday Film II</h3>
-              <span>16:9 · Portrait</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/otf1LOP9VTQ"
@@ -234,13 +197,8 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Long-form Film 09</h3>
-              <span>16:9 · Film</span>
-            </div>
           </article>
-
-          <article class="project" data-reveal>
+          <article class="project">
             <div class="project-visual video-visual">
               <iframe
                 src="https://www.youtube-nocookie.com/embed/JE8-yp6EIPc"
@@ -252,133 +210,85 @@
                 allowfullscreen
               ></iframe>
             </div>
-            <div class="project-meta">
-              <h3>Long-form Film 10</h3>
-              <span>16:9 · Film</span>
-            </div>
           </article>
         </div>
-
         <div class="track-status">
           <div class="progress"><span data-progress="longTrack"></span></div>
           <span class="counter" data-counter="longTrack">01 / 10</span>
         </div>
       </section>
-
       <section
         class="section"
-        style="
-          background: var(--bg-elevated);
-          border-block: 1px solid var(--line);
-        "
+        style="background: var(--panel); border-block: 1px solid var(--line)"
       >
         <div class="wrap">
-          <div class="section-head" data-reveal>
+          <div class="section-head">
             <div>
-              <div class="eyebrow">02 / Portrait format · 9:16</div>
-              <h2>Reels &amp; <em>Shorts.</em></h2>
+              <div class="eyebrow">02 / Portrait format</div>
+              <h2>Reels & Shorts.</h2>
             </div>
             <div class="carousel-controls">
-              <button
-                class="arrow"
-                type="button"
-                data-move="shortTrack"
-                data-dir="-1"
-                aria-label="Scroll reels left"
-              >
-                ←
-              </button>
-              <button
-                class="arrow"
-                type="button"
-                data-move="shortTrack"
-                data-dir="1"
-                aria-label="Scroll reels right"
-              >
+              <button class="arrow" data-move="shortTrack" data-dir="-1">
+                ←</button
+              ><button class="arrow" data-move="shortTrack" data-dir="1">
                 →
               </button>
             </div>
           </div>
-
-          <div class="carousel portrait" id="shortTrack" data-carousel data-cursor="DRAG">
-            <article class="project" data-reveal>
+          <div class="carousel portrait" id="shortTrack" data-carousel>
+            <article class="project">
               <div class="project-visual video-visual">
-                <video controls preload="metadata" playsinline aria-label="Vid 1">
+                <video controls preload="metadata" aria-label="Vid 1">
                   <source src="assets/Videos/vid1.mp4" type="video/mp4" />
                 </video>
               </div>
-              <div class="project-meta">
-                <h3>Reel 01</h3>
-                <span>9:16</span>
-              </div>
             </article>
-
-            <article class="project" data-reveal>
+            <article class="project">
               <div class="project-visual video-visual">
-                <video controls preload="metadata" playsinline aria-label="Reel Mangrooves">
-                  <source src="assets/Videos/Reel_Mangrooves.mp4" type="video/mp4" />
+                <video controls preload="metadata" aria-label="Reel Mangrooves">
+                  <source
+                    src="assets/Videos/Reel_Mangrooves.mp4"
+                    type="video/mp4"
+                  />
                 </video>
               </div>
-              <div class="project-meta">
-                <h3>Mangroves</h3>
-                <span>9:16</span>
-              </div>
             </article>
-
-            <article class="project" data-reveal>
+            <article class="project">
               <div class="project-visual video-visual">
-                <video controls preload="metadata" playsinline aria-label="Allepey">
+                <video controls preload="metadata" aria-label="Allepey">
                   <source src="assets/Videos/Allepey.mp4" type="video/mp4" />
                 </video>
               </div>
-              <div class="project-meta">
-                <h3>Alleppey</h3>
-                <span>9:16</span>
-              </div>
             </article>
-
-            <article class="project" data-reveal>
+            <article class="project">
               <div class="project-visual video-visual">
-                <video controls preload="metadata" playsinline aria-label="Dvitva Launch">
-                  <source src="assets/Videos/Dvitva_Launch.mp4" type="video/mp4" />
+                <video controls preload="metadata" aria-label="Dvitva Launch">
+                  <source
+                    src="assets/Videos/Dvitva_Launch.mp4"
+                    type="video/mp4"
+                  />
                 </video>
               </div>
-              <div class="project-meta">
-                <h3>Dvitva Launch</h3>
-                <span>9:16</span>
-              </div>
             </article>
-
-            <article class="project" data-reveal>
+            <article class="project">
               <div class="project-visual video-visual">
-                <video controls preload="metadata" playsinline aria-label="Valiant">
+                <video controls preload="metadata" aria-label="Valiant">
                   <source src="assets/Videos/Valiant.mp4" type="video/mp4" />
                 </video>
               </div>
-              <div class="project-meta">
-                <h3>Valiant</h3>
-                <span>9:16</span>
-              </div>
             </article>
-
-            <article class="project" data-reveal>
+            <article class="project">
               <div class="project-visual video-visual">
-                <video controls preload="metadata" playsinline aria-label="Munnar">
+                <video controls preload="metadata" aria-label="Munnar">
                   <source src="assets/Videos/Munnar.mp4" type="video/mp4" />
                 </video>
               </div>
-              <div class="project-meta">
-                <h3>Munnar</h3>
-                <span>9:16</span>
-              </div>
             </article>
-
-            <article class="project" data-reveal>
+            <article class="project">
               <div class="project-visual video-visual">
                 <video
                   controls
                   preload="metadata"
-                  playsinline
                   aria-label="Niranjan Sai X Applyryt Test Draft"
                 >
                   <source
@@ -387,25 +297,15 @@
                   />
                 </video>
               </div>
-              <div class="project-meta">
-                <h3>Niranjan × Applyryt</h3>
-                <span>9:16</span>
-              </div>
             </article>
-
-            <article class="project" data-reveal>
+            <article class="project">
               <div class="project-visual video-visual">
-                <video controls preload="metadata" playsinline aria-label="Dvitva">
+                <video controls preload="metadata" aria-label="Dvitva">
                   <source src="assets/Videos/Dvitva_.mp4" type="video/mp4" />
                 </video>
               </div>
-              <div class="project-meta">
-                <h3>Dvitva</h3>
-                <span>9:16</span>
-              </div>
             </article>
           </div>
-
           <div class="track-status">
             <div class="progress"><span data-progress="shortTrack"></span></div>
             <span class="counter" data-counter="shortTrack">01 / 08</span>
@@ -413,17 +313,23 @@
         </div>
       </section>
     </main>
-
     <footer class="wrap footer">
-      <span>© <span class="year"></span> Capture by Niranjan</span>
-      <span>Photography · Video · Visual storytelling</span>
-      <a
+      <span>© <span class="year"></span> Capture by Niranjan</span
+      ><span>Photography · Video · Visual storytelling</span
+      ><a
         href="#"
-        onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;"
+        onclick="
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return false;
+        "
         >Back to top ↑</a
       >
     </footer>
-
     <script src="script.js"></script>
+    <script>
+      document
+        .querySelectorAll(".year")
+        .forEach((e) => (e.textContent = new Date().getFullYear()));
+    </script>
   </body>
 </html>
