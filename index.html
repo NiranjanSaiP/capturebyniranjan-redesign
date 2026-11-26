@@ -12,102 +12,332 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <div class="film-grain" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header class="nav">
       <div class="wrap nav-inner">
-        <a class="brand" href="index.html">CAPTURE <span>BY NIRANJAN</span></a>
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          CAPTURE <span>BY NIRANJAN</span>
+        </a>
         <div class="nav-right">
-          <nav class="nav-links">
-            <a href="index.html" aria-current="page">Home</a
-            ><a href="photography.html">Photography</a
-            ><a href="video.html">Video & Film</a
-            ><a href="about.html">About</a>
+          <nav class="nav-links" aria-label="Primary">
+            <a href="index.html" aria-current="page">Home</a>
+            <a href="photography.html">Photography</a>
+            <a href="video.html">Video &amp; Film</a>
+            <a href="about.html">About</a>
           </nav>
-          <button class="theme" data-theme-toggle>Light mode</button
-          ><button class="menu-btn" aria-expanded="false">Menu</button>
+          <button class="theme" type="button" data-theme-toggle>Light mode</button>
+          <button class="menu-btn" type="button" aria-expanded="false">Menu</button>
         </div>
       </div>
     </header>
+
     <main>
       <section class="hero">
+        <div class="hero-stage" data-hero-parallax aria-hidden="true">
+          <div
+            class="hero-slide active"
+            style="background-image: url('assets/photos/Jathara.jpg')"
+          ></div>
+          <div
+            class="hero-slide"
+            style="
+              background-image: url('assets/photos/StarStaX_DSC_8780-DSC_8913_lighten.jpg');
+            "
+          ></div>
+          <div
+            class="hero-slide"
+            style="background-image: url('assets/photos/new/Jeep.jpg'); background-position: center 62%"
+          ></div>
+          <div
+            class="hero-slide"
+            style="background-image: url('assets/photos/new/river-panorama.jpg')"
+          ></div>
+        </div>
+        <div class="hero-scrim" aria-hidden="true"></div>
+
+        <div class="hero-hud" aria-hidden="true">
+          <div class="wrap hero-hud-inner">
+            <span data-hero-num>FRAME 01 / 04</span>
+            <span>RAW · 24FPS · VISUAL STORYTELLING</span>
+          </div>
+        </div>
+
         <div class="wrap hero-grid">
           <div class="hero-copy">
             <div class="eyebrow">Photography · Video · Visual storytelling</div>
-            <h1>Stories, seen<br />through <em>my lens.</em></h1>
-            <p>
-              A collection of moments, places, light and movement — photographed
-              and shaped by Niranjan.
+            <h1>
+              <span class="reveal-line"><span style="--d: 40ms">Stories, seen</span></span>
+              <span class="reveal-line"
+                ><span style="--d: 140ms">through <em>my lens.</em></span></span
+              >
+            </h1>
+            <p class="reveal-line">
+              <span style="--d: 240ms">
+                A collection of moments, places, light and movement —
+                photographed and shaped by Niranjan.
+              </span>
             </p>
             <div class="actions">
-              <a class="button" href="photography.html">Explore photography ↗</a
-              ><a class="plain-link" href="video.html">Video & film</a>
+              <a class="button" href="photography.html" data-cursor="VIEW"
+                >Explore photography <span aria-hidden="true">↗</span></a
+              >
+              <a class="plain-link" href="video.html" data-cursor="WATCH"
+                >Video &amp; film</a
+              >
+            </div>
+          </div>
+
+          <div class="hero-switcher" role="region" aria-label="Featured hero frames">
+            <div class="hero-scene-meta">
+              <span>Current plate</span>
+              <strong data-hero-title>Jathara · Night Embers</strong>
+            </div>
+            <div class="hero-tabs" role="tablist" aria-label="Select hero photograph">
+              <button
+                class="hero-tab active"
+                type="button"
+                role="tab"
+                aria-selected="true"
+                data-scene-title="Jathara · Night Embers"
+              >
+                01
+              </button>
+              <button
+                class="hero-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-scene-title="StarStaX · Star Trails"
+              >
+                02
+              </button>
+              <button
+                class="hero-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-scene-title="Misty Hills · Expedition"
+              >
+                03
+              </button>
+              <button
+                class="hero-tab"
+                type="button"
+                role="tab"
+                aria-selected="false"
+                data-scene-title="River Panorama · Coastal"
+              >
+                04
+              </button>
             </div>
           </div>
         </div>
       </section>
+
       <section class="section">
         <div class="wrap">
-          <div class="section-head">
+          <div class="section-head" data-reveal>
             <div>
               <div class="eyebrow">Selected paths</div>
-              <h2>Explore the work.</h2>
+              <h2>Explore the <em>work.</em></h2>
             </div>
             <p>
-              Photography first, with a dedicated space for video projects.
+              Photography first, with a dedicated space for long-form films and
+              vertical edits.
             </p>
           </div>
+
           <div class="feature-grid">
-            <a class="feature" href="photography.html"
-              ><img
-                src="assets/photos/spider.jpg"
-                alt="Original sunset photograph"
-              /><span class="feature-label"
-                ><small>01 / Gallery</small><strong>Photography</strong></span
-              ></a
-            ><a class="feature" href="video.html"
-              ><img
+            <a class="feature" href="photography.html" data-reveal data-cursor="GALLERY">
+              <img
+                src="assets/photos/Spider.jpg"
+                alt="Monochrome nature photograph by Niranjan"
+                loading="lazy"
+              />
+              <span class="feature-label">
+                <span>
+                  <small>01 / Gallery · 29 Frames</small>
+                  <strong>Photography</strong>
+                </span>
+                <span class="feature-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
+
+            <a class="feature" href="video.html" data-reveal data-cursor="CINEMA">
+              <img
                 src="assets/photos/thum.gif"
-                alt="Original video still"
-              /><span class="feature-label"
-                ><small>02 / Motion</small
-                ><strong>Video & cinematography</strong></span
-              ></a
-            >
+                alt="Motion reel preview by Niranjan"
+                loading="lazy"
+              />
+              <span class="feature-label">
+                <span>
+                  <small>02 / Motion · Films &amp; Reels</small>
+                  <strong>Video &amp; cinematography</strong>
+                </span>
+                <span class="feature-arrow" aria-hidden="true">↗</span>
+              </span>
+            </a>
           </div>
+
           <div class="quick-links">
-            <a class="quick-link" href="photography.html"
-              ><small>01</small>
-              <h3>Photography</h3>
-              <p>Browse the original photographs.</p></a
-            ><a class="quick-link" href="video.html"
-              ><small>02</small>
-              <h3>Video & film</h3>
-              <p>Long-form films and vertical edits.</p></a
-            ><a class="quick-link" href="about.html"
-              ><small>03</small>
-              <h3>About</h3>
-              <p>Behind the lens.</p></a
-            >
+            <a class="quick-link" href="photography.html" data-reveal data-cursor="OPEN">
+              <small>01</small>
+              <h3>Photography <span aria-hidden="true">↗</span></h3>
+              <p>Browse the original photographs by subject and mood.</p>
+            </a>
+            <a class="quick-link" href="video.html" data-reveal data-cursor="OPEN">
+              <small>02</small>
+              <h3>Video &amp; film <span aria-hidden="true">↗</span></h3>
+              <p>Long-form landscape films and vertical mobile reels.</p>
+            </a>
+            <a class="quick-link" href="about.html" data-reveal data-cursor="OPEN">
+              <small>03</small>
+              <h3>About <span aria-hidden="true">↗</span></h3>
+              <p>Behind the lens — process, perspective and contact.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-sheet" aria-label="Photography contact sheet">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div>
+              <div class="eyebrow">Contact sheet</div>
+              <h2>Recent <em>frames.</em></h2>
+            </div>
+            <p>
+              A continuous look through nature, night skies, coastal towns and
+              quiet everyday light.
+            </p>
+          </div>
+        </div>
+
+        <div class="marquee-stack">
+          <div class="marquee-row">
+            <div class="marquee-track">
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/moon,birds.JPG" alt="Moon and birds" loading="lazy" />
+                <span class="film-frame-meta"><span>Moon &amp; Birds</span><span>Night &amp; Sky</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/new/festival-boat.jpg" alt="Festival boat" loading="lazy" />
+                <span class="film-frame-meta"><span>Festival Boat</span><span>Street</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/Eveshades.jpg" alt="Evening sky shades" loading="lazy" />
+                <span class="film-frame-meta"><span>Eve Shades</span><span>Everyday</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/birds.JPG" alt="Birds in flight" loading="lazy" />
+                <span class="film-frame-meta"><span>Birds</span><span>Nature</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/new/town-from-above.jpg" alt="Town from above" loading="lazy" />
+                <span class="film-frame-meta"><span>Town from Above</span><span>Street</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/gaintwheel.jpg" alt="Giant wheel" loading="lazy" />
+                <span class="film-frame-meta"><span>Giant Wheel</span><span>Street</span></span>
+              </a>
+              <!-- Duplicate track for seamless infinite marquee -->
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/moon,birds.JPG" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Moon &amp; Birds</span><span>Night &amp; Sky</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/new/festival-boat.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Festival Boat</span><span>Street</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/Eveshades.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Eve Shades</span><span>Everyday</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/birds.JPG" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Birds</span><span>Nature</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/new/town-from-above.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Town from Above</span><span>Street</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/gaintwheel.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Giant Wheel</span><span>Street</span></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="marquee-row reverse">
+            <div class="marquee-track">
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/new/sunset-river.jpg" alt="Sunset over the river" loading="lazy" />
+                <span class="film-frame-meta"><span>Sunset River</span><span>Night &amp; Sky</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/new/Butterfly.jpeg" alt="Butterfly on flowers" loading="lazy" />
+                <span class="film-frame-meta"><span>Butterfly</span><span>Nature</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/drops.jpg" alt="Water droplets" loading="lazy" />
+                <span class="film-frame-meta"><span>Drops</span><span>Nature</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/new/fishing-boats.jpg" alt="Fishing boats" loading="lazy" />
+                <span class="film-frame-meta"><span>Fishing Boats</span><span>Street</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/new/pastel-sky.jpg" alt="Pastel sky" loading="lazy" />
+                <span class="film-frame-meta"><span>Pastel Sky</span><span>Night &amp; Sky</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" data-cursor="VIEW">
+                <img src="assets/photos/tenetipark.jpg" alt="Teneti Park" loading="lazy" />
+                <span class="film-frame-meta"><span>Teneti Park</span><span>Street</span></span>
+              </a>
+              <!-- Duplicate track for seamless infinite marquee -->
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/new/sunset-river.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Sunset River</span><span>Night &amp; Sky</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/new/Butterfly.jpeg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Butterfly</span><span>Nature</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/drops.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Drops</span><span>Nature</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/new/fishing-boats.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Fishing Boats</span><span>Street</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/new/pastel-sky.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Pastel Sky</span><span>Night &amp; Sky</span></span>
+              </a>
+              <a class="film-frame" href="photography.html" aria-hidden="true" tabindex="-1">
+                <img src="assets/photos/tenetipark.jpg" alt="" loading="lazy" />
+                <span class="film-frame-meta"><span>Teneti Park</span><span>Street</span></span>
+              </a>
+            </div>
           </div>
         </div>
       </section>
     </main>
+
     <footer class="wrap footer">
-      <span>© <span class="year"></span> Capture by Niranjan</span
-      ><span>Photography · Video · Visual storytelling</span
-      ><a
+      <span>© <span class="year"></span> Capture by Niranjan</span>
+      <span>Photography · Video · Visual storytelling</span>
+      <a
         href="#"
-        onclick="
-          window.scrollTo({ top: 0, behavior: 'smooth' });
-          return false;
-        "
+        onclick="window.scrollTo({ top: 0, behavior: 'smooth' }); return false;"
         >Back to top ↑</a
       >
     </footer>
+
     <script src="script.js"></script>
-    <script>
-      document
-        .querySelectorAll(".year")
-        .forEach((e) => (e.textContent = new Date().getFullYear()));
-    </script>
   </body>
 </html>
