@@ -315,13 +315,15 @@ button {
 }
 .photo-caption {
   display: flex;
-  justify-content: flex-end;
+  justify-content: space-between;
+  align-items: baseline;
   gap: 12px;
   padding: 10px 0 5px;
-  font-size: 0.7rem;
+  font-size: 0.72rem;
 }
 .photo-caption span:first-child {
-  display: none;
+  color: var(--ink);
+  font-weight: 500;
 }
 .photo-caption span:last-child {
   color: var(--muted);
